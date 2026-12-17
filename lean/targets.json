@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-011522-C6FA-BalancedSixColoringsForceRainbowSixCycles",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "70acd13bc0666b0da59f341f15d7f66f10a3888557c756258a136cee44181a0d",
+      "source": {
+        "revision": "5543c128c56a5719f14d0d00b292c8213527bc00",
+        "path": "README.md",
+        "sha256": "cd47e9d5099546a435679d932f8351ee1018727677ceb675ec83229bc774fbcf",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Erdős (1996), page 9, Problem 6, paragraph beginning “The other unsolved problem states”, rainbow hexagon clause.",
+        "prior_credit": "Erdős posed the question explicitly in 1996. Clemen and Wagner resolved the four-vertex clique clause of the same question."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every positive integer $t$, does every balanced six-coloring of the edges of $K_{12t+1}$ contain a rainbow six-cycle? Its six cycle edges must have pairwise distinct colors. Edges joining nonconsecutive cycle vertices may have arbitrary colors.",
+          "title": "Does every balanced six-coloring of a complete graph contain a rainbow six-cycle?",
+          "value": "The target preserves the all-orders quantifier in Erdős’s six-colour question and applies the colour condition to the six cycle edges."
+        },
+        "zh": {
+          "statement": "对每个正整数 $t$，完全图 $K_{12t+1}$ 的每种平衡六色边染色是否都含有彩虹六环？六条环边的颜色须两两不同。环上不相邻顶点之间的边可以使用任意颜色。",
+          "title": "完全图的每种平衡六色边染色都含有彩虹六环吗？",
+          "value": "目标保留 Erdős 六色问题对所有指定阶数的量词，并把颜色条件逐一落实到六条环边。"
+        }
+      }
+    }
+  }
 }
